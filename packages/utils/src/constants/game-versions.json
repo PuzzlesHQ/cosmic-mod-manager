@@ -1,5 +1,11 @@
 [
     {
+        "label": "0.6.9",
+        "value": "0.6.9",
+        "releaseType": "alpha",
+        "major": false
+    },
+    {
         "label": "0.6.8",
         "value": "0.6.8",
         "releaseType": "alpha",
